@@ -9,7 +9,7 @@ enableRobotsTXT = true
 
 [params]
 opis = "writing some cyber stuff but not only afterhours"
-github = "https://github.com/nilmuvann"
+github = "https://github.com/Nilmuvann"
 
 [[menus.main]]
 name = "episodes"
