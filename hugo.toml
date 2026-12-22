@@ -8,7 +8,7 @@ pluralizeListTitles = false
 enableRobotsTXT = true
 
 [params]
-opis = "Mostly cyber, mostly afterhours;"
+opis = "Mostly cyber, mostly afterhours."
 github = "https://github.com/Nilmuvann"
 
 [[menus.main]]
