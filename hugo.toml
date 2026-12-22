@@ -1,6 +1,6 @@
 # ZMIEŃ te trzy wartości: TWOJLOGIN, title i opis
 baseURL = "https://nilmuvann.github.io/"
-title = "night shift"
+title = "night shift;"
 
 defaultContentLanguage = "en"
 capitalizeListTitles = false
@@ -8,7 +8,7 @@ pluralizeListTitles = false
 enableRobotsTXT = true
 
 [params]
-opis = "writing some cyber stuff but not only afterhours"
+opis = "Mostly cyber, mostly afterhours;"
 github = "https://github.com/Nilmuvann"
 
 [[menus.main]]
