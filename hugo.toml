@@ -1,0 +1,30 @@
+# ZMIEŃ te trzy wartości: TWOJLOGIN, title i opis
+baseURL = "https://nilmuvann.github.io/"
+title = "night shift"
+
+defaultContentLanguage = "en"
+capitalizeListTitles = false
+pluralizeListTitles = false
+enableRobotsTXT = true
+
+[params]
+opis = "writing some cyber stuff but not only afterhours"
+github = "https://github.com/nilmuvann"
+
+[[menus.main]]
+name = "episodes"
+pageRef = "/posts"
+weight = 10
+
+[[menus.main]]
+name = "tags"
+pageRef = "/tags"
+weight = 20
+
+[[menus.main]]
+name = "about me"
+pageRef = "/about"
+weight = 30
+
+[markup.highlight]
+style = "monokai"

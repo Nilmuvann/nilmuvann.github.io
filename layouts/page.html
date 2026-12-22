@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article>
+  {{ if eq .Section "posts" }}
+  <p class="etykieta">Epis0de {{ partial "numer.html" . }}</p>
+  {{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Section "posts" }}
+  <p class="meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>
+    <span>{{ .ReadingTime }} min read</span>
+    {{ range .GetTerms "tags" }}<a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
+    {{ end }}
+  </p>
+  {{ end }}
+  <div class="tekst">
+    {{ .Content }}
+  </div>
+  {{ if eq .Section "posts" }}
+  <nav class="dalej" aria-label="More episodes">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><small>Older</small>{{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a class="prawy" href="{{ .RelPermalink }}"><small>Newer</small>{{ .Title }}</a>{{ end }}
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

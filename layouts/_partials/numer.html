@@ -1,0 +1,7 @@
+{{- /* Numer odcinka liczony od najstarszego wpisu */ -}}
+{{- $strona := . -}}
+{{- $nr := 0 -}}
+{{- range $i, $wpis := (where site.RegularPages "Section" "posts").ByDate -}}
+  {{- if eq $wpis.RelPermalink $strona.RelPermalink -}}{{- $nr = add $i 1 -}}{{- end -}}
+{{- end -}}
+{{- printf "%03d" $nr -}}
