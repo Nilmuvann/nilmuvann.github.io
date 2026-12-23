@@ -1,6 +1,6 @@
 # ZMIEŃ te trzy wartości: TWOJLOGIN, title i opis
 baseURL = "https://nilmuvann.github.io/"
-title = "night shift;"
+title = "night-shift;"
 
 defaultContentLanguage = "en"
 capitalizeListTitles = false
